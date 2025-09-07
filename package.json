@@ -1,0 +1,14 @@
+{
+  "name": "orangehrm-playwright-cucumber-js",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "cucumber-js --require steps/**/*.js --publish-quiet",
+    "pw:install": "playwright install"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.8.0",
+    "chai": "^4.3.10",
+    "playwright": "^1.46.0"
+  }
+}
